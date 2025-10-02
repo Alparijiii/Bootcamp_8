@@ -1,0 +1,16 @@
+{
+  "name": "personal-web",
+  "version": "1.0.0",
+  "description": "Project identitas diri menggunakan Express.js",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "type": "module",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
